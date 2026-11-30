@@ -119,7 +119,7 @@ setInterval(updateAllCounters, 1000);
     ['Mi lugar seguro','En tus brazos encuentro esa tranquilidad que no cambiaría por nada.','Vale por una tarde de abrazos sin mirar el teléfono.'],
     ['Una aventura','Quiero seguir coleccionando viajes, locuras, fotografías y recuerdos contigo.','Reto: hagamos una lista de tres lugares que queremos visitar juntos.'],
     ['Eres especial','No tienes que hacer nada extraordinario para hacerme feliz. Tu existencia ya lo consigue.','Reto: dime algo de mí que te parezca especial y yo te diré algo de ti.'],
-    ['Un poquito de magia','Si la Navidad tiene magia, estoy seguro de que una parte de ella llegó cuando te conocí (2❤️).','Plan: Cena Romantica de Celebración.'],
+    ['Un poquito de magia','Si la Vida tiene magia, estoy seguro de que una parte de ella llegó cuando te conocí (2❤️).','Plan: Cena Romantica de Celebración.'],
     ['El futuro','Me emociona pensar en todas las historias que todavía nos faltan por vivir.','Reto: imaginemos cómo queremos celebrar nuestra próxima Navidad.'],
     ['Hoy te elijo','Entre millones de personas, mi corazón sigue encontrando razones para elegirte.','Dilo mirándome a los ojos: hoy también te elijo.'],
     ['Un recuerdo','Piensa en nuestro momento más bonito. Yo tengo muchos, y todos tienen algo en común: tú.','Reto: compartamos una foto de un recuerdo que nunca queremos olvidar.'],
