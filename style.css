@@ -1,103 +1,23 @@
-body {
-    font-family: Arial, sans-serif;
-    margin: 0;
-    padding: 0;
-    background-color: #222; /* Dark theme background */
-    color: #fff; /* Light text color */
+
+.love-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+}
+.love-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(236, 72, 153, 0.3);
+}
+.highlight { color: #ec4899; font-weight: bold; }
+.heart { color: #ec4899; animation: pulse 1.5s infinite; }
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
 }
 
-.container {
-    max-width: 800px;
-    margin: 0 auto;
-    text-align: center;
-    padding: 30px;
-}
-
-.header {
-    padding-bottom: 20px;
-}
-
-h1 {
-    font-size: 2.5em;
-    margin-bottom: 10px;
-}
-
-#countdown {
-    font-size: 1.8em;
-    font-weight: bold;
-}
-
-.content {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
-
-.love-animation-container {
-    position: relative;
-    margin-bottom: 20px;
-}
-
-.love {
-    font-size: 3em;
-    color: #e74c3c; /* Red color for "Love" */
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    text-shadow: 0 0 5px rgba(255, 0, 0, 0.5); /* Text shadow effect */
-}
-
-.hearts {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    width: 100px;
-    height: 100px;
-    overflow: hidden;
-}
-
-.heart {
-    width: 50%;
-    height: 100%;
-    position: absolute;
-    border-radius: 50%;
-    background-color: #e74c3c; /* Red color for hearts */
-    animation: heartbeat 1.5s infinite alternate ease-in-out;
-}
-
-.heart-1 {
-    left: 0;
-    animation-delay: 0.2s;
-}
-
-.heart-2 {
-    right: 0;
-    animation-delay: 0.4s;
-}
-
-@keyframes heartbeat {
-    0% {
-        transform: scale(1);
-    }
-    50% {
-        transform: scale(1.1);
-    }
-    100% {
-        transform: scale(1);
-    }
-}
-
-/* Media queries for mobile responsiveness */
-
-@media only screen and (max-width: 768px) {
-    .container {
-        padding: 20px;
-    }
-
-    h1 {
-        font-size: 2em;
-    }
-    
-}
+/* Calendario de Adviento: estilos aislados para no alterar el diseño existente */
+#advent-calendar{--wine:#50162b;--wine2:#76243e;--red:#a33c52;--gold:#e7c58d;--cream:#fff8ef;--ink:#582238}
+#advent-calendar *{box-sizing:border-box}#advent-calendar{margin:0;min-height:100vh;background:#f5e9df;color:var(--cream);font-family:Georgia,"Times New Roman",serif}#advent-calendar .page{position:relative;isolation:isolate;overflow:hidden;max-width:1100px;margin:0 auto;padding:clamp(28px,5vw,58px) clamp(14px,4vw,34px) 30px;background:radial-gradient(ellipse at 8% 4%,#a64c60 0,transparent 31%),radial-gradient(ellipse at 95% 88%,#351020 0,transparent 37%),linear-gradient(145deg,#711d37,#3b1228 80%);min-height:100vh;box-shadow:0 0 55px #37102035}#advent-calendar .snow{position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.35;background-image:radial-gradient(#fff 1px,transparent 1px),radial-gradient(#f5d9b4 1px,transparent 1px);background-size:43px 43px,67px 67px;background-position:0 0,20px 28px;animation:snow-drift 18s linear infinite}@keyframes snow-drift{to{background-position:0 180px,20px 208px}}#advent-calendar .hero{text-align:center;max-width:740px;margin:0 auto 28px}#advent-calendar .eyebrow{font:700 .7rem Arial,sans-serif;letter-spacing:.25em;color:var(--gold)}#advent-calendar h1{font-weight:500;font-size:clamp(2.1rem,7vw,4.3rem);margin:14px 0 5px;color:#fff8ef}#advent-calendar h1 span, #advent-calendar footer span{color:#f2b8c4}#advent-calendar .subtitle{margin:0;color:var(--gold);font:600 .9rem Arial,sans-serif;letter-spacing:.11em}#advent-calendar .intro{max-width:590px;margin:20px auto 26px;color:#f8e8e4;font:1rem/1.7 Arial,sans-serif}#advent-calendar .progress-wrap{max-width:540px;margin:auto}#advent-calendar .progress-label{display:flex;justify-content:space-between;gap:12px;margin-bottom:8px;color:#f9e8e1;font: .78rem Arial,sans-serif}#advent-calendar .progress-label strong{color:var(--gold)}#advent-calendar .progress{height:8px;border-radius:20px;background:#ffffff30;overflow:hidden}#advent-calendar .progress span{display:block;width:0;height:100%;border-radius:20px;background:linear-gradient(90deg,#d8ad6e,#fff0c8);transition:width .45s ease}#advent-calendar .calendar{max-width:900px;margin:0 auto;padding:clamp(12px,3vw,24px);border:1px solid #e7c58b88;border-radius:22px;background:#ffffff0c;box-shadow:inset 0 0 35px #ffffff08,0 14px 35px #210a173d}#advent-calendar .calendar-top{display:flex;justify-content:center;align-items:center;gap:18px;margin:0 0 17px;color:var(--gold);font:700 .66rem Arial,sans-serif;letter-spacing:.2em}#advent-calendar .calendar-top span{font-size:1.1rem}#advent-calendar .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}#advent-calendar .day-card{--tilt:0deg;position:relative;min-height:115px;border:1px solid #e8c98f99;border-radius:13px;padding:12px 6px 10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;color:#fff8ef;background:linear-gradient(145deg,#a44056,#711c37);box-shadow:0 6px 13px #1d07143d;cursor:pointer;transition:transform .25s,filter .25s,background .25s;overflow:hidden}#advent-calendar .day-card:nth-child(3n){background:linear-gradient(145deg,#b18a54,#79502f)}#advent-calendar .day-card:nth-child(4n){background:linear-gradient(145deg,#35614f,#1e4038)}#advent-calendar .day-card:hover:not(:disabled){transform:translateY(-5px) rotate(-1deg);filter:brightness(1.12)}#advent-calendar .day-card:focus-visible, #advent-calendar .close:focus-visible, #advent-calendar .photo-button:focus-visible{outline:3px solid #ffe5ac;outline-offset:3px}#advent-calendar .day-card:disabled{cursor:not-allowed;filter:saturate(.55);opacity:.73}#advent-calendar .day-card.opened{background:linear-gradient(145deg,#fff0d7,#e8c994);color:#672038}#advent-calendar .day-number{font:700 clamp(1.5rem,4vw,2.15rem)/1 Arial,sans-serif}#advent-calendar .day-icon{font-size:1.4rem;line-height:1}#advent-calendar .day-status{font: .65rem Arial,sans-serif;letter-spacing:.03em}#advent-calendar .day-card .seal{position:absolute;top:7px;right:9px;color:#ffe5b0;font-size:.7rem}#advent-calendar .photo-area{max-width:900px;margin:20px auto 0;padding:17px 19px;border:1px solid #e7c58b66;border-radius:17px;background:#ffffff0b;display:flex;align-items:center;gap:14px;flex-wrap:wrap}#advent-calendar .photo-copy{display:flex;align-items:center;gap:12px;flex:1;min-width:210px}#advent-calendar .mini-heart{font-size:2rem;color:#f3c0c8}#advent-calendar .photo-copy h2{margin:0 0 4px;color:#ffeddb;font-size:1.05rem;font-weight:500}#advent-calendar .photo-copy p, #advent-calendar .photo-hint{margin:0;color:#e8cfc8;font: .78rem/1.45 Arial,sans-serif}#advent-calendar .photo-button{display:inline-flex;align-items:center;justify-content:center;padding:11px 15px;border-radius:30px;border:1px solid var(--gold);color:#ffe9c3;background:#ffffff0c;font:600 .78rem Arial,sans-serif;cursor:pointer}#advent-calendar .photo-button:hover{background:#ffffff1c}#advent-calendar .photo-hint{width:100%;padding-left:44px;font-size:.68rem}#advent-calendar footer{text-align:center;margin:27px 0 0;color:#f5d9b0;font:italic 1rem Georgia,serif}#advent-calendar .modal{position:fixed;inset:0;z-index:10;display:none;align-items:center;justify-content:center;padding:18px}#advent-calendar .modal.show{display:flex}#advent-calendar .modal-backdrop{position:absolute;inset:0;background:#170711c9;backdrop-filter:blur(5px)}#advent-calendar .letter{position:relative;width:min(490px,100%);max-height:92vh;overflow:auto;padding:25px 25px 24px;border:2px solid #e2bd80;border-radius:22px;color:var(--ink);background:linear-gradient(145deg,#fffaf2,#f4dfc4);box-shadow:0 22px 65px #10050d99;animation:letter-in .45s cubic-bezier(.2,.8,.2,1) both}@keyframes letter-in{from{opacity:0;transform:translateY(28px) scale(.94)}to{opacity:1;transform:translateY(0) scale(1)}}#advent-calendar .close{position:absolute;top:8px;right:13px;border:0;background:transparent;color:#672038;font:2rem/1 Arial;cursor:pointer}#advent-calendar .letter-top{text-align:center;color:#a36a36;font:700 .63rem Arial,sans-serif;letter-spacing:.2em}#advent-calendar .letter-top span{color:#c48d52}#advent-calendar .opened-envelope{position:relative;width:100px;height:72px;margin:18px auto 7px;perspective:500px}#advent-calendar .env-back, #advent-calendar .env-front, #advent-calendar .env-flap, #advent-calendar .env-paper{position:absolute;inset:0;border-radius:5px}#advent-calendar .env-back{background:#b34b60}#advent-calendar .env-paper{width:78px;height:62px;left:11px;top:-10px;background:#fff8eb;display:grid;place-items:center;color:#c94e68;font-size:1.6rem;box-shadow:0 2px 5px #52203433;animation:paper-rise .75s .18s ease both}#advent-calendar .env-front{top:25px;background:linear-gradient(145deg,#d66a79,#a73b55);clip-path:polygon(0 0,50% 60%,100% 0,100% 100%,0 100%)}#advent-calendar .env-flap{background:#e28a91;clip-path:polygon(0 0,100% 0,50% 68%);transform-origin:top;animation:flap-open .7s ease both}@keyframes flap-open{to{transform:rotateX(180deg);z-index:0}}@keyframes paper-rise{from{transform:translateY(22px);opacity:.5}to{transform:translateY(-8px);opacity:1}}#advent-calendar .letter-content{text-align:center;animation:content-in .55s .35s both}@keyframes content-in{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}#advent-calendar .day{margin:8px 0;color:#a36a36;font:700 .68rem Arial,sans-serif;letter-spacing:.2em}#advent-calendar .letter h2{font-size:1.7rem;font-weight:500;margin:7px 0 12px}#advent-calendar .message{font:1.05rem/1.7 Georgia,serif;margin:0}#advent-calendar .letter-photo{display:block;width:min(230px,75%);max-height:190px;object-fit:cover;margin:14px auto;border:5px solid #fff;border-radius:12px;box-shadow:0 5px 18px #6b344322}#advent-calendar .challenge{display:flex;align-items:flex-start;gap:10px;text-align:left;margin:17px 0 0;padding:12px 14px;border-radius:12px;background:#f0dfc9;font: .88rem/1.5 Arial,sans-serif}#advent-calendar .challenge span{font-size:1.2rem;color:#b34b60}#advent-calendar .challenge p{margin:0}#advent-calendar .signature{margin:18px 0 0;color:#9b5360;font:italic .95rem Georgia,serif}#advent-calendar .signature span{color:#c44e68}#advent-calendar .toast{position:fixed;left:50%;bottom:20px;z-index:20;transform:translate(-50%,20px);padding:10px 15px;border-radius:30px;background:#fff4df;color:#612039;box-shadow:0 5px 20px #0003;font: .8rem Arial,sans-serif;opacity:0;pointer-events:none;transition:.25s}#advent-calendar .toast.show{opacity:1;transform:translate(-50%,0)}#advent-calendar .float-heart{position:fixed;z-index:15;bottom:-20px;pointer-events:none;color:#f4aeba;text-shadow:0 2px 8px #3c102a88;animation:float-up 2.3s ease-out forwards}@keyframes float-up{to{transform:translateY(-95vh) rotate(35deg);opacity:0}}#advent-calendar .preview-banner{position:sticky;top:0;z-index:5;margin:-30px -10px 20px;padding:9px;text-align:center;border-radius:0 0 12px 12px;background:#f4d59c;color:#552039;font:700 .72rem Arial,sans-serif;letter-spacing:.04em}
+@media(min-width:650px){#advent-calendar .grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}#advent-calendar .day-card{min-height:130px}}@media(max-width:370px){#advent-calendar .grid{gap:7px}#advent-calendar .day-card{min-height:92px}#advent-calendar .day-status{font-size:.58rem}#advent-calendar .calendar{padding:10px}}@media(prefers-reduced-motion:reduce){#advent-calendar *, #advent-calendar *::before, #advent-calendar *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

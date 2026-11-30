@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>♥️ℳ  👩🏻‍❤️‍💋‍👨🏻  ℳ♥️</title>
+    <title>Marilin & Mauricio ❤️ | Nuestro viaje de amor</title>
     <meta
       name="description"
-      content=""
+      content="Nuestro viaje de amor y calendario de adviento para compartir 24 sorpresas en diciembre."
     />
     <meta
       name="keywords"
@@ -16,31 +16,7 @@
       href="https://unpkg.com/tailwindcss@^2/dist/tailwind.min.css"
       rel="stylesheet"
     />
-    <style>
-      .love-card {
-        background: rgba(255, 255, 255, 0.1);
-        backdrop-filter: blur(10px);
-        border: 1px solid rgba(255, 255, 255, 0.2);
-        transition: all 0.3s ease;
-      }
-      .love-card:hover {
-        transform: translateY(-5px);
-        box-shadow: 0 10px 20px rgba(236, 72, 153, 0.3);
-      }
-      .highlight {
-        color: #ec4899;
-        font-weight: bold;
-      }
-      .heart {
-        color: #ec4899;
-        animation: pulse 1.5s infinite;
-      }
-      @keyframes pulse {
-        0% { transform: scale(1); }
-        50% { transform: scale(1.1); }
-        100% { transform: scale(1); }
-      }
-    </style>
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body class="bg-gray-900 text-white min-h-screen">
     <div class="container mx-auto px-4 py-8">
@@ -104,7 +80,7 @@
           <h2 class="text-2xl font-bold mb-4 text-center">𝑁𝑢𝑒𝑠𝑡𝑟𝑎 𝐹𝑒𝑐ℎ𝑎 𝐸𝑠𝑝𝑒𝑐𝑖𝑎𝑙 </h2>
           <h2 class="text-2xl font-bold mb-4 text-center">📅 ℳ & ℳ </h2>
           <p class="text-lg mb-2 text-center">💞 𝐃𝐨𝐧𝐝𝐞 𝐓𝐨𝐝𝐨 𝐂𝐨𝐦𝐞𝐧𝐳𝐨 💞</p>
-        </br>
+        <br />
           <p class="text-lg mb-2">Puerto Cortés</p>
           <p class="highlight">Octubre 17, 2026</p>
           <p class="text-lg mt-4 mb-2">Hora:</p>
@@ -115,18 +91,59 @@
         <div class="love-card rounded-xl p-6 flex items-center justify-center">
           <div class="text-center">
             <span class="heart text-4xl">. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.</span>
-               </br>
+               <br />
             <p class="text-2xl mb-4 text-center">♡ 𝐂𝐚𝐝𝐚 𝐌𝐨𝐦𝐞𝐧𝐭𝐨 𝐂𝐨𝐧𝐭𝐢𝐠𝐨 𝐄𝐬 𝐄𝐬𝐩𝐞𝐜𝐢𝐚𝐥. ♡</p>
              <p class="text-2xl mb-4 text-center">♡𝑰 𝒍𝒐𝒗𝒆 𝒚𝒐𝒖♡</p>
             <span class="heart text-4xl">ﮩ٨ـﮩﮩ٨ـ♡ﮩ٨ـﮩﮩ٨ـ</span>
           </div>
         </div>
       </div>
-
-      <footer class="text-center text-gray-400 mt-12">
-        <p>Created with love by Mauricio</p>
-      </footer>
     </div>
+    <section id="advent-calendar" aria-label="Calendario de Adviento para enamorados">
+<main class="page">
+    <div class="snow" aria-hidden="true"></div>
+    <header class="hero">
+      <div class="eyebrow">✦ UNA NAVIDAD PARA DOS ✦</div>
+      <h1>Nuestro diciembre <span>♥</span></h1>
+      <p class="subtitle">24 días · 24 sorpresas · Un solo amor</p>
+      <p class="intro">Hay un pequeño secreto esperándote cada día. Abre una ventana, descubre una frase y recuerda cuánto significas para mí.</p>
+      <div class="progress-wrap">
+        <div class="progress-label"><span id="progressText">0 de 24 sorpresas descubiertas</span><strong id="progressPct">0%</strong></div>
+        <div class="progress"><span id="progressBar"></span></div>
+      </div>
+    </header>
+
+    <section class="calendar" aria-label="Calendario de adviento">
+      <div class="calendar-top"><span>❄</span><span>ABRE UNA SORPRESA CADA DÍA</span><span>❄</span></div>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <section class="photo-area">
+      <div class="photo-copy"><span class="mini-heart">♡</span><div><h2>Nuestro recuerdo favorito</h2><p>Esta fotografía está incluida en el proyecto y aparecerá dentro de cada sorpresa.</p></div></div>
+      <p class="photo-hint" id="photoHint">Foto cargada desde assets/fotos/nuestra-foto.jpg</p>
+    </section>
+    <footer>Hecho con amor, solo para nosotros <span>♥</span></footer>
+  </main>
+
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <article class="letter" role="dialog" aria-modal="true" aria-labelledby="letterTitle">
+      <button class="close" id="close" aria-label="Cerrar">×</button>
+      <div class="letter-top"><span>✦</span> UN MENSAJE PARA TI <span>✦</span></div>
+      <div class="opened-envelope" aria-hidden="true"><div class="env-back"></div><div class="env-paper">♥</div><div class="env-flap"></div><div class="env-front"></div></div>
+      <div class="letter-content">
+        <p class="day" id="dayLabel">DÍA 01 · DICIEMBRE</p>
+        <h2 id="letterTitle"></h2>
+        <img id="letterPhoto" class="letter-photo" alt="Nuestro recuerdo juntos" hidden>
+        <p id="message" class="message"></p>
+        <div class="challenge"><span>♡</span><p id="activity"></p></div>
+        <p class="signature">Con todo mi amor <span>♥</span></p>
+      </div>
+    </article>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+</section>
+
     <script src="script.js"></script>
   </body>
 </html>
