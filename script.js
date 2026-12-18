@@ -1,4 +1,4 @@
-// Important Dates
+Important Dates
 const loveStartDate = new Date("2026-08-17T17:00:00"); // Relationship start date
 const loveStartDatesa = new Date("2026-10-17T17:00:00"); // Relationship start date
 const aathilBirthday = new Date("1999-01-12T00:00:00"); // Aathil's birthday
